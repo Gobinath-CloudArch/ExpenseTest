@@ -1,0 +1,9 @@
+{
+  "appId": "com.gobinath.familyexpenser",
+  "appName": "Family Expenser",
+  "webDir": "www",
+  "server": {
+    "url": "https://gobinath-cloudarch.github.io/Expense/mobile-index.html",
+    "cleartext": true
+  }
+}
